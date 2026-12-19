@@ -1,0 +1,8 @@
+/* Aurelia Sky Courier — full-viewport canvas stage, no page scroll. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #0b1626; overflow: hidden; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center; background: radial-gradient(120% 90% at 50% 30%, #17365c 0%, #0b1626 70%); }
+#sky { width: min(100vw, calc(100vh * 1.6)); height: min(100vh, calc(100vw / 1.6)); display: block; box-shadow: 0 24px 80px rgba(0,0,0,.55); }
+#touch-controls { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: none; gap: 8px; }
+#touch-controls button { min-width: 52px; height: 44px; border: 1px solid rgba(255,255,255,.45); border-radius: 10px; background: rgba(8,20,38,.62); color: #eaf4ff; font: 700 14px system-ui, sans-serif; }
+@media (pointer: coarse) { #touch-controls { display: flex; } }
